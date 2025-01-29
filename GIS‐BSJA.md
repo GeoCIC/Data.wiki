@@ -1,3 +1,5 @@
+# Aplicación de Tecnología GIS para el monitoreo y conservación sostenible de ANP y AVA, caso de aplicación BSJA
+
 En este repositorio se encuentran algunos de los datos geográficos relacionados con el proyecto Aplicación de Tecnología GIS para el monitoreo y conservación sostenible de ANP y AVA, caso de aplicación BSJA.
 
 Este proyecto se enfoca en el desarrollo de la aplicación de tecnología de Sistemas de Información Geográfica (GIS) para el monitoreo y conservación sostenible de Áreas Naturales Protegidas y Áreas De Valor Ambiental. Un sistema funcional en un ambiente real y operable a escala pre-comercial, caso de aplicación Bosque de San Juan de Aragón, CDMX.
