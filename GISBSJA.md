@@ -22,6 +22,7 @@ Desarrollar e implementar una plataforma GIS para el monitoreo y conservación s
 
 ![Imagen 1](https://github.com/user-attachments/assets/3b359cb0-c73c-47de-b6f8-788c2f7ea1a2)
 
+![imagen](https://github.com/user-attachments/assets/df9b9aea-5ca6-4e0e-8b74-165528583368)
 
 
 
